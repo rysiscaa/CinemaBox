@@ -31,6 +31,14 @@ CinemaBox/
 ├── nbproject/
 ├── src/
 │   └── bioskop/
+│       ├── assets/
+│       ├── model/
+│       ├── util/
+│       ├── view/
+│       │   ├── common/
+│       │   ├── pelanggan/
+│       │   └── staff/
+│       └── Main.java
 ├── .gitattributes
 ├── .gitignore
 ├── build.xml
